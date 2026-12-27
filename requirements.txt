@@ -1,0 +1,10 @@
+numpy
+matplotlib
+opencv-python
+pandas
+scikit-learn
+scipy
+Pillow
+seaborn
+joblib
+tensorflow
